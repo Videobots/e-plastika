@@ -1,0 +1,83 @@
+{
+  "submission": {
+    "timestamp": "17/12/2026 12:48:07",
+    "submissionId": "ENT-20261217-124807-D41E"
+  },
+  "header": {
+    "docType": "ΠΑΡ",
+    "series": "Α",
+    "docNo": "0000027550",
+    "docDesc": "Παραγγελία πώλησης",
+    "company": "00",
+    "step": "ΑΡΧΙΚΟ",
+    "issueDate": "17/12/2026",
+    "delDate": "19/12/2026",
+    "delTime": "08:00",
+    "custCode": "4378",
+    "custName": "ΥΔΡΟΤΕΧΝΙΚΗ ΔΟΚΙΜΗ Ε.Ε.",
+    "afm": "997766554",
+    "branchCode": "ΕΔΡ",
+    "branchDesc": "ΛΟΓΙΣΤΗΡΙΟ",
+    "slsCode": "052",
+    "slsName": "Πωλητής Νοτίου Τομέα",
+    "payTerms": "001 / Μετρητά",
+    "pricePol": "Λιανική 2026",
+    "reason": "Παραγγελία έργου",
+    "parcels": 2,
+    "whs": "00-00",
+    "contact": "Μηχανικός έργου",
+    "recipient": "Εργοτάξιο ΥΔΡΟΤΕΧΝΙΚΗΣ",
+    "delAddrCode": "ΕΡΓ",
+    "delAddr": "ΕΡΓΟΤΑΞΙΟ ΠΑΡΑΔΟΣΗΣ",
+    "notes": "Πληρωμή με την παράδοση. Επικοινωνία με τον μηχανικό πριν την άφιξη."
+  },
+  "lines": [
+    {
+      "aa": 1,
+      "item": "13001",
+      "multi": "1300162014-6",
+      "desc": "ΣΩΛ. ALPERT-THERM Φ16*2",
+      "sn": "SN-2026-0533",
+      "cmt": "",
+      "supp": "SUP-AT-16",
+      "ldate": "19/12/2026",
+      "lot": "C-50",
+      "mm": "50m",
+      "qty": 8,
+      "price": 93.5,
+      "base": 400,
+      "closed": 0,
+      "balHq": 550,
+      "balVol": 2950,
+      "disc": 3,
+      "net": 725.56
+    },
+    {
+      "aa": 2,
+      "item": "13002",
+      "multi": "1300202014-6",
+      "desc": "ΣΩΛ. ALPERT-THERM Φ20*2",
+      "sn": "SN-2026-0534",
+      "cmt": "",
+      "supp": "SUP-AT-20",
+      "ldate": "19/12/2026",
+      "lot": "C-50",
+      "mm": "50m",
+      "qty": 5,
+      "price": 118,
+      "base": 250,
+      "closed": 0,
+      "balHq": 320,
+      "balVol": 1750,
+      "disc": 3,
+      "net": 572.3
+    }
+  ],
+  "totals": {
+    "qty": 650,
+    "net": 1297.86,
+    "vat": 311.49,
+    "total": 1609.35,
+    "payable": 1609.35
+  }
+}
